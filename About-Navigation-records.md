@@ -48,11 +48,11 @@ in pushed viewcontroller,do as follow:
     1. chang the background color:
        set: navigationBar.barTintColor property
        this property descript in apple document"The tint color to apply to the navigation bar background.
-This color is made translucent by default unless you set the translucent property to NO."
+       This color is made translucent by default unless you set the translucent property to NO."
 
     2. chang the text color:
        set: navigationBar.tintColor
        below content is coming from apple document.
-       "The behavior of tintColor for bars has changed on iOS 7.0. It no longer affects the bar's background
- and behaves as described for the tintColor property added to UIView.
+       "The behavior of tintColor for bars has changed on iOS 7.0. 
+        It no longer affects the bar's background and behaves as described for the tintColor property added to UIView.
  To tint the bar's background, please use -barTintColor."
