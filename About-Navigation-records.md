@@ -40,3 +40,19 @@ in pushed viewcontroller,do as follow:
     archive good effect，we should do as follow：
     1. befor push the would ViewController,we must config the viewcontroller.hidesBottomBarWhenPushed=YES.
     2. and then,push the viewcontroller.
+
+## how to modify(change) navigationBar background color and bar(item) text color
+
+#### to do as follows:
+
+    1. chang the background color:
+       set: navigationBar.barTintColor property
+       this property descript in apple document"The tint color to apply to the navigation bar background.
+This color is made translucent by default unless you set the translucent property to NO."
+
+    2. chang the text color:
+       set: navigationBar.tintColor
+       below content is coming from apple document.
+       "The behavior of tintColor for bars has changed on iOS 7.0. It no longer affects the bar's background
+ and behaves as described for the tintColor property added to UIView.
+ To tint the bar's background, please use -barTintColor."
