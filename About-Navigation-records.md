@@ -55,4 +55,4 @@ in pushed viewcontroller,do as follow:
        below content is coming from apple document.
        "The behavior of tintColor for bars has changed on iOS 7.0. 
         It no longer affects the bar's background and behaves as described for the tintColor property added to UIView.
- To tint the bar's background, please use -barTintColor."
+       To tint the bar's background, please use -barTintColor."
