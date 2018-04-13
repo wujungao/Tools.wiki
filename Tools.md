@@ -12,3 +12,8 @@
 2. +(uint16_t)readFormattedDataHead:(NSData *)formattedData
     
     read formatted data head,which is the whole formated data length.
+
+## ToolManager
+1. ToolManager contain UIDevice Authorization functions.
+
+2. and plan building it for containing more functions...
