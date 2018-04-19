@@ -12,11 +12,10 @@
     2. so, we can use a serial queue for all similar refresh method invoking.
        code like below:
        
-       `serialQueue=dispatch_queue_create(RefreshTableViewQueueName.UTF8String , NULL);`
-       `dispatch_async(self.serialQueue, ^{
+       serialQueue=dispatch_queue_create(RefreshTableViewQueueName.UTF8String , NULL);
+       dispatch_async(self.serialQueue, ^{
 
-              dispatch_async(dispatch_get_main_queue(), ^{
-                  
-                   //tableview refresh mothod invoking...
-              });
-        });`
+            dispatch_async(dispatch_get_main_queue(), ^{
+                //tableview refresh mothod invoking...
+            });
+       });
