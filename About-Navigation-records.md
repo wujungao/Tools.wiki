@@ -57,3 +57,13 @@ in pushed viewcontroller,do as follow:
        "The behavior of tintColor for bars has changed on iOS 7.0. 
         It no longer affects the bar's background and behaves as described for the tintColor property added to UIView.
        To tint the bar's background, please use -barTintColor."
+
+## how to hidden some page back button item
+
+#### code below:
+
+    self.navigationItem.leftBarButtonItem=nil;
+    self.navigationItem.leftBarButtonItems=nil;
+    [self.navigationItem setHidesBackButton:YES];
+
+    1. we must set leftBarButtonItem=nil and leftBarButtonItems=nil
