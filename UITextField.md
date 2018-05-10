@@ -32,3 +32,21 @@
             }
         }
     }
+
+### solution 2
+
+#### code below
+    
+     [textfield addTarget:self action:@selector(inputTextChanged:) forControlEvents:UIControlEventEditingChanged];
+
+    #pragma mark -
+     -(void)inputTextChanged:(UITextField *)sender{
+    
+         UITextRange *tr=sender.markedTextRange;
+    
+         if(!tr || tr==nil ||
+            (tr && [tr isKindOfClass:[UITextRange class]] &&
+            [tr isEmpty])){
+             //do something...
+         }
+     }
