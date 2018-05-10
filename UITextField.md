@@ -18,12 +18,17 @@
         if(tf &&
            [tf isKindOfClass:[UITextField class]]){
             
-            //the NSString+CateString.h method
-            NSString *text=[NSString stringByTrimmingBothEndWhiteSpace:tf.text];
-
-            if(text.length>10){
+            UITextRange *tr=sender.markedTextRange;
+    
+           if(!tr || tr==nil ||
+              (tr && [tr isKindOfClass:[UITextRange class]] &&
+              [tr isEmpty])){
             
-                tf.text=[tf.text substringToIndex:10];
+                 //the NSString+CateString.h method
+                 NSString *text=[NSString stringByTrimmingBothEndWhiteSpace:tf.text];
+                 if(text.length>10){
+                    tf.text=[tf.text substringToIndex:10];
+                 }
             }
         }
     }
