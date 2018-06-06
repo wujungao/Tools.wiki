@@ -80,7 +80,7 @@ in pushed viewcontroller,do as follow:
          return YES;
      }
 
-- (BOOL)gestureRecognizer:(UIGestureRecognizer *)gestureRecognizer shouldBeRequiredToFailByGestureRecognizer:(UIGestureRecognizer *)otherGestureRecognizer
+     - (BOOL)gestureRecognizer:(UIGestureRecognizer *)gestureRecognizer shouldBeRequiredToFailByGestureRecognizer:(UIGestureRecognizer *)otherGestureRecognizer
      {
          return [gestureRecognizer isKindOfClass:UIScreenEdgePanGestureRecognizer.class];
      }
