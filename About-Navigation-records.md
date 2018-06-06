@@ -67,3 +67,20 @@ in pushed viewcontroller,do as follow:
     [self.navigationItem setHidesBackButton:YES];
 
     1. we must set leftBarButtonItem=nil and leftBarButtonItems=nil
+
+## how to enable navigationController.interactivePopGestureRecongnizer 
+
+#### code below:
+    
+     Protocol：UIGestureRecognizerDelegate
+     self.navigationController.interactivePopGestureRecognizer.delegate=self;
+
+     - (BOOL)gestureRecognizer:(UIGestureRecognizer *)gestureRecognizer      shouldRecognizeSimultaneouslyWithGestureRecognizer:(UIGestureRecognizer *)otherGestureRecognizer
+     {
+         return YES;
+     }
+
+- (BOOL)gestureRecognizer:(UIGestureRecognizer *)gestureRecognizer shouldBeRequiredToFailByGestureRecognizer:(UIGestureRecognizer *)otherGestureRecognizer
+     {
+         return [gestureRecognizer isKindOfClass:UIScreenEdgePanGestureRecognizer.class];
+     }
